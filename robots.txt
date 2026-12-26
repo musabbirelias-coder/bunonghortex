@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bunonghortex.com/sitemap.xml
